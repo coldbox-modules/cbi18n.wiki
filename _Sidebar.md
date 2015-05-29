@@ -1,5 +1,5 @@
-* [Internationalization (i18n) & Resource Bundles](https://github.com/ColdBox/cbox-i18n/wiki/Internationalization-i18n-And-Resource-Bundles.md)
-	* [Introduction](https://github.com/ColdBox/cbox-i18n/wiki/Introduction.md) 
+* [Internationalization (i18n) & Resource Bundles](https://github.com/ColdBox/cbox-i18n/wiki/Internationalization-i18n-And-Resource-Bundles)
+	* [Introduction](https://github.com/ColdBox/cbox-i18n/wiki/Introduction) 
 	* [Configuration](https://github.com/ColdBox/cbox-i18n/wiki/Configuration)
 		* [Configuration With No Resource Bundles](Configuration-With-No-Resource-Bundles)
 	* [Coding for i18n](https://github.com/ColdBox/cbox-i18n/wiki/Coding-for-i18n)
