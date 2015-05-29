@@ -2,4 +2,4 @@ ColdBox can provide your applications with internationalization and localization
 
 ####Credits
 
-These plugins where based on Mr. Paul Hastings [work](http://www.sustainablegis.com/blog/cfg11n/)
+These plugins where based on Mr. Paul Hastings work.
