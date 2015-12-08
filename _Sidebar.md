@@ -4,6 +4,5 @@
 	* [Coding for i18n](https://github.com/ColdBox/cbox-i18n/wiki/Coding-for-i18n)
 		* [Resource Bundle Tools](https://github.com/ColdBox/cbox-i18n/wiki/Resource-Bundle-Tools)
 	* [How do I change Locales?](https://github.com/ColdBox/cbox-i18n/wiki/How-do-I-change-Locales)
-	* [Notes](https://github.com/ColdBox/cbox-i18n/wiki/Notes)
 	* [Best Practices](https://github.com/ColdBox/cbox-i18n/wiki/Best-Practices)
 	* [Resources](https://github.com/ColdBox/cbox-i18n/wiki/Resources)
