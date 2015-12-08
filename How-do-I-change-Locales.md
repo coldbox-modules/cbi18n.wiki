@@ -19,7 +19,6 @@ component{
 
 	property name="i18n" inject="i18n@cbi18n";
 	
-	
 	function changeLocale(){
 		i18n.setFWLocale( 'en_US' );
 	}
