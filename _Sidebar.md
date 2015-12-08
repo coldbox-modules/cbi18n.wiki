@@ -2,7 +2,6 @@
 	* [Configuration](https://github.com/ColdBox/cbox-i18n/wiki/Configuration)
 		* [Configuration With No Resource Bundles](Configuration-With-No-Resource-Bundles)
 	* [Coding for i18n](https://github.com/ColdBox/cbox-i18n/wiki/Coding-for-i18n)
-		* [Plugin Properties](https://github.com/ColdBox/cbox-i18n/wiki/Plugin-Properties)
 		* [Resource Bundle Tools](https://github.com/ColdBox/cbox-i18n/wiki/Resource-Bundle-Tools)
 	* [How do I change Locales?](https://github.com/ColdBox/cbox-i18n/wiki/How-do-I-change-Locales)
 	* [Notes](https://github.com/ColdBox/cbox-i18n/wiki/Notes)
