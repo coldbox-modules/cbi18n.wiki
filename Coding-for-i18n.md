@@ -44,24 +44,43 @@ function getResource(
 function $r()
 ```
 
+## Bundle Aliases
+You can leverage the `getResource() or $r()` method to retrieve resources from specific bundles by using the `bundle` argument or the `@bundle` convention.
+
+```js
+// Direct
+#getResource( resource="common.ok", bundle="cbcore" )#
+
+// Convetion
+#getResource( "common.ok@cbcore")#
+```
+
+We do like our `@bundle` convention as it looks prettier and you type a lot less.
+
+## Examples
+
 Here are some examples of usage
  
 ```javascript
 Your locale is #getFwLocale()#!
 
 // localized button
-#html.submitButton(value=getResource('btn.submit'))#
+#html.submitButton( value=getResource( 'btn.submit' ) )#
 
 // Localized string with replacements via arrays
 #html.h2( $r(resource="txt.hello", values=[ "Luis", "Majano" ] ) )#
+
 // txt.hello resource
 txt.hello="Hello Mr {1} {2}! I hope you have an awesome day Mr. {2}!"
 
 // Localized string with replacements via structs
 #html.h2( getResource(resource="txt.hello", values={ name="Luis", age="35" } ) )#
+
 // txt.hello resource
 txt.hello="Hello Mr {name}! You are {age} years old today!"
 
+// Localized string from a bundle, notice the @cbcore alias
+#getResource( 'common.ok@cbcore' )#
 
 // function change a user's locale
 function changeLocale(event,rc,prc){
