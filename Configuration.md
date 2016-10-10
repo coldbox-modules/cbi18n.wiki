@@ -10,11 +10,16 @@ i18n = {
     localeStorage = "cookie",
     // The value to show when a translation is not found
     unknownTranslation = "**NOT FOUND**",
+    logUnknownTranslation = true | false,
     // Extra resource bundles to load
     resourceBundles = {
         alias = "path"
-    }
+    },
+    //Specify a Custom Resource Service, which should implement the methods or extend the base i18n ResourceService ( e.g. - using a database to store i18n )
+    customResourceService = ""
 };
 ```
 
-Each module in your ColdBox Application can have its own resource bundles that can be loaded by this module and thus providing modular i18n resources
+Each module in your ColdBox Application can have its own resource bundles that can be loaded by this module and thus providing modular i18n resources.  
+
+[More information on custom resource services](https://github.com/coldbox-modules/cbox-i18n/wiki/Custom-Resource-Services).
