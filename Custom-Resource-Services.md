@@ -53,9 +53,7 @@ public string function getResource(
 	//An array, struct or simple string of value replacements to use on the resource string
 	any values,
 	//default
-	any bundle="default",
-	//Optional argument used to populate the draft comment.  If null the default comment will be used
-	string draftComment,
+	any bundle="default"
 ){
 	//prevent errors via empty label strings from being passed
 	if( !len( trim(resource) ) ) return resource;
