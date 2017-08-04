@@ -3,7 +3,7 @@ If you elect not to use property files for your resource bundles, or need to exp
 To begin, create a custom resource service which extends the core i18n resource service:
 
 ```
-component name="MyCustomResourceService" extends="cb18n.models.ResourceService" singleton=true{
+component name="MyCustomResourceService" extends="cbi18n.models.ResourceService" singleton=true{
   property name="Controller" inject="coldbox";
   property name="Wirebox" inject="wirebox";
 
