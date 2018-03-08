@@ -1,4 +1,4 @@
-* A great utility for localization is [Attesoro](http://attesoro.org/), which can help you build your resource bundles. 
+* A great utility for localization is [Attesoro](http://attesoro.org/), which can help you build your resource bundles. Drawback for Attesoro is you can only edit one language simultaneously.
 * Eclipse Resource Bundle Editor Plugin: http://sourceforge.net/projects/eclipse-rbe/ is another FANTASTIC editor for eclipse.
 * IBM's [Resource Bundle Manager](http://www-306.ibm.com/software/globalization/icu/rbmanager.jsp) which is awesome too.
 
